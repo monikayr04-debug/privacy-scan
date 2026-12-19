@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PrivacyScan - Sensitive Information Detector</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>PrivacyScan</h1>
+            <p>Smart Sensitive Information Detector</p>
+        </header>
+
+        <section class="scanner">
+
+            <h2>Scan Your Text</h2>
+
+            <p>Paste your text below to detect sensitive information.</p>
+
+            <textarea
+                id="inputText"
+                placeholder="Enter your text here...">
+            </textarea>
+
+            <button id="scanButton" onclick="scanText()">
+                Scan Now
+            </button>
+
+        </section>
+
+        <section class="results">
+
+            <h2>Scan Results</h2>
+
+            <div class="result-cards">
+
+                <div class="card">
+                    <h3>Total Findings</h3>
+                    <p id="totalFindings">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Email Count</h3>
+                    <p id="emailCount">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Phone Count</h3>
+                    <p id="phoneCount">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Privacy Score</h3>
+                    <p id="privacyScore">100</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
